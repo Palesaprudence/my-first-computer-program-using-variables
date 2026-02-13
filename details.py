@@ -1,0 +1,5 @@
+name=input("please enter youe name:")
+age=input("plese enter your age:")
+houseNum=input("please enter house number:")
+street=input("please enter the name of the street you live in:")
+print("This is"+ name+ "he"+ age + "years old and lives at"+ houseNum + street)
